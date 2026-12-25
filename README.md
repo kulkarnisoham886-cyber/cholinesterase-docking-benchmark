@@ -62,6 +62,14 @@ Targets: human BChE (PDB **4BDS**) and human AChE (PDB **7XN1**). Docking with
 
 ### Score does not rank potency
 
+![Vina score against measured potency for both enzymes](figures/fig1_score_vs_potency.png)
+
+*Vina score against measured potency, for butyrylcholinesterase (a) and
+acetylcholinesterase (b). Each point is one of the 149 compounds; open circles
+are the 16 multi-component structures whose counterions were not stripped. The
+grey line is the fit. Potency spans more than five orders of magnitude from
+left to right, and the scores do not follow it.*
+
 Spearman ρ between measured pIC₅₀ and Vina score, across 149 compounds:
 
 | Enzyme | ρ (pIC₅₀, score) | 95% CI | Variance explained |
@@ -91,6 +99,14 @@ potency. Their mean Vina scores differ by **0.37 kcal/mol**.
 
 ### Score difference does not predict selectivity
 
+![Cross-enzyme score difference against measured selectivity](figures/fig2_selectivity.png)
+
+*The cross-enzyme score difference against measured selectivity. If the score
+difference worked, points would climb from bottom-left to top-right. Instead
+they sit almost entirely above the zero line at every measured selectivity —
+the score prefers BChE for nearly every compound, including the ones measured
+as strongly AChE-selective.*
+
 The cross-enzyme score difference ΔScore versus measured log-selectivity:
 ρ = **+0.146**, CI [−0.009, +0.291].
 
@@ -101,6 +117,15 @@ classifier on the two extreme strata it is worse than a coin flip —
 resamples).
 
 ### Why small validation sets mislead
+
+![Distribution of Spearman rho from 6-compound calibration sets](figures/fig3_calibration_size-v1.png)
+
+*What a 6-compound calibration set can show. Each draw is a random 6 of the
+149; the blue line is the true value over all 149. The spread covers almost
+the whole possible range, and the shaded region — about a third of all draws —
+gets the sign backwards. (The figure reads 31.7% from an earlier Monte Carlo
+draw; the current run gives 31.8%, and the Monte Carlo uncertainty on that
+figure is ±0.2 percentage points.)*
 
 The common practice is to validate a docking protocol on a handful of known
 actives. Drawing 6 compounds at random from this set, 200,000 times, and
