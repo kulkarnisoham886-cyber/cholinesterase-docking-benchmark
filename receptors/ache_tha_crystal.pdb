@@ -1,0 +1,32 @@
+CRYST1  104.578  104.578  322.501  90.00  90.00 120.00 P 31 2 1     12
+HETATM    1  C1  THA A 601      51.084 -37.723 -28.971  1.00 39.13      E    C  
+HETATM    2  C2  THA A 601      49.865 -38.154 -28.457  1.00 29.40      E    C  
+HETATM    3  C3  THA A 601      49.079 -39.037 -29.186  1.00 34.14      E    C  
+HETATM    4  C4  THA A 601      49.572 -39.500 -30.508  1.00 27.79      E    C  
+HETATM    5  C5  THA A 601      50.794 -39.045 -30.983  1.00 23.78      E    C  
+HETATM    6  C6  THA A 601      51.542 -38.161 -30.212  1.00 40.59      E    C  
+HETATM    7  N7  THA A 601      47.890 -39.462 -28.692  1.00 21.71      E    N  
+HETATM    8  C8  THA A 601      47.072 -40.322 -29.349  1.00 29.34      E    C  
+HETATM    9  C9  THA A 601      47.447 -40.865 -30.687  1.00 23.89      E    C  
+HETATM   10  C10 THA A 601      48.735 -40.443 -31.289  1.00 20.76      E    C  
+HETATM   11  C11 THA A 601      45.770 -40.719 -28.687  1.00 24.77      E    C  
+HETATM   12  C12 THA A 601      44.813 -41.341 -29.696  1.00 27.27      E    C  
+HETATM   13  C13 THA A 601      45.519 -42.431 -30.489  1.00 26.42      E    C  
+HETATM   14  C14 THA A 601      46.548 -41.825 -31.434  1.00 12.76      E    C  
+HETATM   15  N15 THA A 601      49.130 -40.901 -32.501  1.00 32.05      E    N  
+CONECT    1    2    6
+CONECT    2    1    3
+CONECT    3    2    4    7
+CONECT    4    3    5   10
+CONECT    5    4    6
+CONECT    6    1    5
+CONECT    7    3    8
+CONECT    8    7    9   11
+CONECT    9    8   10   14
+CONECT   10    4    9   15
+CONECT   11    8   12
+CONECT   12   11   13
+CONECT   13   12   14
+CONECT   14    9   13
+CONECT   15   10
+END

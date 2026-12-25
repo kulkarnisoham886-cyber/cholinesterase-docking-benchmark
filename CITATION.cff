@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: A matched-pair cholinesterase docking benchmark
+message: >-
+  If you use this dataset or code, please cite the Zenodo deposit below.
+type: dataset
+authors:
+  - given-names: Soham Swapnil
+    family-names: Kulkarni
+    affiliation: School of Pharmacy, MIT World Peace University, Pune, India
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25385582
+    description: Zenodo deposit
+repository-code: ""
+abstract: >-
+  A benchmark of 149 compounds with measured IC50 values against both human
+  butyrylcholinesterase and acetylcholinesterase, docked against both enzymes
+  with AutoDock Vina 1.2.7. The matched-pair design lets each compound act as
+  its own control for size and chemistry. Vina scores rank neither measured
+  potency (partial rho 0.099 and 0.002 after controlling for molecular weight)
+  nor cross-enzyme selectivity (AUC 0.388). Includes the full curation
+  pipeline, all 300 docking logs and poses, and the analysis scripts.
+keywords:
+  - molecular docking
+  - AutoDock Vina
+  - scoring function
+  - butyrylcholinesterase
+  - acetylcholinesterase
+  - Alzheimer's disease
+  - benchmark
+  - ChEMBL
+license: CC-BY-SA-3.0
+date-released: "2026-12-24"

@@ -1,0 +1,17 @@
+ChEMBL release: ChEMBL_37
+
+ChEMBL activity records retrieved                          28501
+After species audit                                        28311
+After quality filters                                      12383
+After covalent exclusion (quality-filtered records)        10480
+Matched on both enzymes, both <= 10 uM                      1423
+Distinct Murcko scaffolds                                    764
+
+selectivity span: 70795-fold AChE-selective to 6607-fold BChE-selective
+
+natural stratum distribution:
+  BChE>=10x      133    9.3%
+  BChE 3-10x     105    7.4%
+  within 3x      541   38.0%
+  AChE 3-10x     213   15.0%
+  AChE>=10x      431   30.3%

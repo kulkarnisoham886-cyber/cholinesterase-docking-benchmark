@@ -1,0 +1,45 @@
+Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
+
+Copyright (c) 2026 Soham Swapnil Kulkarni
+
+This repository contains data derived from ChEMBL, which is released by the
+European Bioinformatics Institute under the Creative Commons
+Attribution-ShareAlike 3.0 Unported licence. The derived data in this
+repository is therefore distributed under the same licence, and the scripts
+are offered under the same terms for consistency.
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided that you:
+
+  - give appropriate credit and indicate if changes were made; and
+  - distribute any derivative work under this same licence.
+
+Full licence text:
+  https://creativecommons.org/licenses/by-sa/3.0/legalcode
+
+Human-readable summary:
+  https://creativecommons.org/licenses/by-sa/3.0/
+
+---
+
+THIRD-PARTY MATERIAL
+
+ChEMBL (release 37)
+  European Molecular Biology Laboratory - European Bioinformatics Institute.
+  Licensed CC BY-SA 3.0. https://www.ebi.ac.uk/chembl/
+
+Protein structures 4BDS and 7XN1
+  RCSB Protein Data Bank. https://www.rcsb.org/
+
+AutoDock Vina 1.2.7
+  Not included in this repository. Distributed separately by the Scripps
+  Research Institute under the Apache License 2.0.
+  https://github.com/ccsb-scripps/AutoDock-Vina
+
+---
+
+NO WARRANTY
+
+This material is provided "as is", without warranty of any kind, express or
+implied. It is research output, not clinical or regulatory guidance, and must
+not be used as a basis for medical decisions.

@@ -1,0 +1,141 @@
+analysable compounds: 149
+bootstrap resamples: 5000   calibration draws: 200000   seed: 20261215
+
+========================================================================
+THE DOCKED SET
+========================================================================
+pIC50 BChE range      : 5.03 to 10.52  (span 5.49 log units, 309030-fold)
+pIC50 AChE range      : 5.01 to 10.22
+log-selectivity range : -3.84 to 3.82
+BChE score span       : 4.64 kcal/mol (-12.370 to -7.731)
+
+stratum composition:
+  BChE>=10x    30
+  BChE 3-10x   30
+  within 3x    30
+  AChE 3-10x   29
+  AChE>=10x    30
+
+formal charge: 75 at +0, 61 at +1, 12 at +2, 1 at +3
+
+========================================================================
+PROPERTIES OF THE DOCKED SET (min / Q1 / median / Q3 / max)
+========================================================================
+  Molecular weight (Da)    198.30   372.90   413.90   473.60   599.80
+  Rotatable bonds            0.00     5.00     7.00     9.00    13.00
+  Longest dimension (A)      9.00    13.20    15.80    18.00    19.90
+  cLogP (Crippen)           -1.33     2.70     3.50     4.83     8.05
+  TPSA (A^2)                 7.68    42.77    55.64    73.92   134.74
+  H-bond donors              0.00     1.00     2.00     3.00     4.00
+  pIC50 BChE                 5.03     5.80     6.51     7.53    10.52
+  pIC50 AChE                 5.01     5.68     6.24     7.18    10.22
+
+========================================================================
+DOCKING SCORE vs MEASURED POTENCY
+========================================================================
+  rho(pIC50, score) BChE : -0.235   95% CI [-0.384, -0.074]
+      Pearson r -0.189, variance explained 3.6%
+  rho(pIC50, score) AChE : -0.102   95% CI [-0.263, +0.061]
+      Pearson r -0.151, variance explained 2.3%
+  difference rho(BChE) - rho(AChE) : -0.133   95% CI [-0.336, +0.069]
+
+  rho(MW, score) BChE : -0.539
+  rho(MW, score) AChE : -0.549
+  rho(MW, pIC50 BChE) : +0.287
+
+  partial rho(pIC50, score | MW) BChE : -0.099  95% CI [-0.283, +0.073]
+  partial rho(pIC50, score | MW) AChE : -0.002
+
+========================================================================
+TWO FURTHER DESCRIPTIONS OF THE SAME FAILURE
+========================================================================
+  14 most potent : mean pIC50 9.18, mean score -9.737
+  14 least potent: mean pIC50 5.15, mean score -9.370
+  score difference: 0.37 kcal/mol
+
+  enrichment by ranking on score:
+    pIC50 >= 7 : 59 of 149 active; top 59 by score contain 31
+        precision 52.5% vs 39.6% by chance, enrichment factor 1.33
+    pIC50 >= 8 : 27 of 149 active; top 27 by score contain 6
+        precision 22.2% vs 18.1% by chance, enrichment factor 1.23
+
+========================================================================
+CROSS-ENZYME SCORE DIFFERENCE vs MEASURED SELECTIVITY
+========================================================================
+  rho(selectivity, dScore) : +0.146   95% CI [-0.009, +0.291]
+  Pearson r                : +0.161
+  rho(MW, dScore)          : +0.071
+  dScore > 0 for 135 of 149 compounds
+
+  AUC (>=10x BChE-sel vs >=10x AChE-sel) : 0.388  95% CI [0.244, 0.536]
+  bootstrap resamples below 0.50         : 92.9%
+
+  by measured stratum:
+    stratum         n   mean dS    median  predicted BChE-preferring
+    BChE>=10x      30    +0.946    +0.915  1 / 30
+    BChE 3-10x     30    +0.779    +0.910  2 / 30
+    within 3x      30    +0.942    +0.932  2 / 30
+    AChE 3-10x     29    +0.687    +0.690  6 / 29
+    AChE>=10x      30    +0.588    +0.760  3 / 30
+
+  sign-of-dScore classifier on the two extreme strata:
+    1 of 30 strongly BChE-selective called correctly
+    27 of 30 strongly AChE-selective called correctly
+    overall accuracy 46.7% (28/60) against 50% by chance
+
+========================================================================
+dSCORE AGAINST THE RUN-TO-RUN NOISE ESTIMATE
+========================================================================
+  |dScore| within 1 SD (0.20 kcal/mol): 15 of 149 (10.1%)
+  |dScore| within 2 SD (0.40 kcal/mol): 30 of 149 (20.1%)
+  |dScore| within 3 SD (0.60 kcal/mol): 51 of 149 (34.2%)
+
+========================================================================
+LEAVE ONE STRATUM OUT
+========================================================================
+  removed            n rho(pIC50,s)  rho(sel,dS)
+  none             149       -0.235       +0.146
+  BChE>=10x        119       -0.275       +0.137
+  BChE 3-10x       119       -0.311       +0.190
+  within 3x        119       -0.190       +0.167
+  AChE 3-10x       120       -0.153       +0.123
+  AChE>=10x        119       -0.215       +0.099
+
+========================================================================
+MULTI-COMPONENT STRUCTURES
+========================================================================
+  multi-component ligands in the analysed set: 16 of 149
+  of these, 16 carry the whole-species MW, overstating by 62.7 Da on average and up to 159.8 Da
+
+  variant                    n  rho(p,s)B rho(MW,s)B  part|MW B  part|MW A rho(sel,dS)      dS>0
+  all, MW as recorded      149     -0.235     -0.539     -0.099     -0.002     +0.146  135/149
+  single-component only    133     -0.230     -0.535     -0.042     +0.032     +0.197  122/133
+  all, MW largest frag     149     -0.235     -0.531     -0.065     +0.010     +0.146  135/149
+
+========================================================================
+REWEIGHTING TO THE NATURAL SELECTIVITY DISTRIBUTION
+========================================================================
+  natural mix over 1423 matched compounds:
+    BChE>=10x      9.3%
+    BChE 3-10x     7.4%
+    within 3x     38.0%
+    AChE 3-10x    15.0%
+    AChE>=10x     30.3%
+
+  rho(pIC50, score)       : -0.308  95% CI [-0.450, -0.153]
+  rho(selectivity, dScore): +0.186  95% CI [+0.024, +0.334]
+  reweighted resamples giving the correct (negative) sign: 1.2%
+
+========================================================================
+A 6-COMPOUND CALIBRATION SET
+========================================================================
+  true rho over all 149 compounds : -0.235
+  median over 200000 draws          : -0.26
+  2.5th percentile            : -0.89
+  25th percentile             : -0.54
+  75th percentile             : +0.09
+  97.5th percentile           : +0.66
+  draws giving the wrong sign (rho > 0)      : 31.8%
+  draws giving rho > +0.5 (strongly inverted): 6.1%
+  draws giving rho < -0.5 (strongly correct) : 27.6%
+  Monte Carlo uncertainty on a ~32% figure   : +/-0.2 pp

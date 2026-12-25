@@ -1,0 +1,14 @@
+* text=auto eol=lf
+
+# Keep scientific data files byte-identical
+*.pdbqt  -text
+*.pdb    -text
+*.cif    -text
+*.log    -text
+*.csv    -text
+
+# Binary
+*.png    binary
+*.pdf    binary
+*.zip    binary
+*.gz     binary
